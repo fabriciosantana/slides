@@ -314,140 +314,85 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 <!-- _class: compact -->
 
-# Procedimentos metodológicos
+# Natureza e abordagem da pesquisa
 
-- **Natureza e abordagem da pesquisa**
-  - **Natureza**: aplicada, exploratória e descritiva
-  - **Método de abordagem**: hipotético-dedutiva, com componente indutivo
-  - **Abordagem**: multimétodos com estratégias quantitativas e qualitativas
-  - **Delineamento**: pesquisa bibliográfica, pesquisa documental, estudo de caso aplicado e aplicação controlada do protocolo avaliativo
-  - **Enquadramento**: _Design Science Research_
-
----
-
-<!-- 1:00 -->
-
-# Caso empírico: o corpus
-
-<div class="columns" style="--columns: 4;">
-
-<div class="callout">
-
-**15.729**
-
-Registros de discursos da 56ª Legislatura.
-
-</div>
-
-<div class="callout">
-
-**15.039**
-
-Com texto integral (95,61%).
-
-</div>
-
-<div class="callout">
-
-**687**
-
-Com resumo como substituto (4,37%).
-
-</div>
-
-<div class="callout">
-
-**3**
-
-Sem texto ou resumo utilizável (0,02%).
-
-</div>
-
-</div>
-
-<div class="small">
-
-15.726 registros (99,98%) têm algum conteúdo utilizável. O corpus compreende pronunciamentos do Senado Federal entre 2019 e 2023.
-
-</div>
-
-<div class="source">Fonte: caracterização documental apresentada na dissertação.</div>
+- **Natureza**: aplicada, exploratória e descritiva
+- **Método de abordagem**: hipotético-dedutiva, com componente indutivo
+- **Abordagem**: multimétodos com estratégias quantitativas e qualitativas
+- **Delineamento**: pesquisa bibliográfica, pesquisa documental, estudo de caso aplicado e aplicação controlada do protocolo avaliativo
+- **Enquadramento**: _Design Science Research_
 
 ---
 
-<!-- 1:00 -->
 <!-- _class: compact -->
 
-# Bateria de perguntas
+<!-- _class: compact -->
+
+# Coleta e análise do corpus
+
+<div class="tiny">
+
+> O corpus compreende pronunciamentos do Senado Federal entre 2019 e 2023 construído a partir do portal de dados abertos do Senado e disponibilizado no Hugging Face em https://huggingface.co/datasets/fabriciosantana/discursos-senado-legislatura-56
+
+- 15.729 Registros de discursos da 56ª Legislatura.
+- 15.039 Com texto integral (95,61%).
+
+</div>
 
 <div class="columns">
 
 <div>
 
-## Material de trabalho
-
-- 200 perguntas distribuídas em 16 categorias.
-- Piloto estratificado com 32 perguntas: duas por categoria.
-- Categorias cobrem autoria, comparação, citações, consultas multifocais, evidência negativa, síntese e outros desafios.
+<img src="../images/mcdia-qualificacao/discursos-por-mes.png">
 
 </div>
 
-<div class="callout">
+<div>
 
-**Estado da curadoria**
-
-A classificação distingue perguntas respondíveis, parcialmente respondíveis e não respondíveis. As fontes indicativas ainda precisam ser validadas como evidências de referência.
+<img src="../images/mcdia-qualificacao/discursos-partido-por-ano.png">
 
 </div>
 
 </div>
-
-<blockquote>O conjunto amplia a cobertura de tipos de consulta, mas não é uma amostra probabilística de perguntas reais.</blockquote>
 
 ---
 
 <!-- 1:00 -->
 <!-- _class: compact -->
 
-# Sistema estudado
+# Construção dos dados de avaliação
 
-<div class="columns" style="--columns: 3;">
+<div class="small">
 
-<div class="callout">
+**Bateria de perguntas**
 
-**Preparação e avaliação**
+- 200 perguntas distribuídas em 16 categorias
+- Piloto estratificado com 32 perguntas: duas por categoria
+- Categorias cobrem autoria, comparação, citações, consultas multifocais, evidência negativa, síntese e outros
+- Classificação: perguntas respondíveis, parcialmente respondíveis e não respondíveis
 
-Scripts Python para preparar documentos e registrar as avaliações.
+**Exemplos**
 
-</div>
+- Quais argumentos do Paulo Paim sobre a concentração bancária no Brasil?
+- Compare como Ciro Nogueira e Wellington Fagundes usam diagnósticos econômicos para defender mudanças estruturais.
+- Separe, em duas listas, a posição de Confúcio Moura e Izalci Lucas sobre educação, ciência e financiamento.
 
-<div class="callout">
 
-**Interface e orquestração**
-
-Open WebUI recebe a pergunta e coordena o fluxo RAG.
-
-</div>
-
-<div class="callout">
-
-**Armazenamento vetorial**
-
-ChromaDB mantém os trechos indexados para recuperação.
+> As hipóteses serão avaliadas pelo par pergunta–resposta, vinculado às evidências recuperadas e às afirmações verificáveis da resposta
 
 </div>
 
-</div>
+---
 
-<div class="callout">
+<!-- 1:00 -->
+<!-- _class: compact -->
 
-**Fluxo observado**
+# Piloto e experimento de viabilidade
 
-Pergunta → recuperação de trechos → contexto encaminhado ao modelo → resposta, fontes e metadados registrados para inspeção.
-
-</div>
-
-<div class="source">Arquitetura descrita no capítulo do artefato e caso empírico.</div>
+- **Preparação e avaliação**: Scripts Python para preparar documentos e registrar as avaliações
+- **Interface e orquestração**: Open WebUI recebe a pergunta e coordena o fluxo RAG
+- **Armazenamento vetorial**: ChromaDB mantém os trechos indexados para recuperação
+- **Fluxo**: Pergunta → recuperação de trechos → contexto encaminhado ao modelo → resposta, fontes e metadados registrados para inspeção
 
 ---
 
