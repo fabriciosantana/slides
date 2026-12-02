@@ -314,7 +314,14 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 <!-- _class: compact -->
 
-# Procedimento metodológico
+# Procedimentos metodológicos
+
+- **Natureza e abordagem da pesquisa**
+  - **Natureza**: aplicada, exploratória e descritiva
+  - **Método de abordagem**: hipotético-dedutiva, com componente indutivo
+  - **Abordagem**: multimétodos com estratégias quantitativas e qualitativas
+  - **Delineamento**: pesquisa bibliográfica, pesquisa documental, estudo de caso aplicado e aplicação controlada do protocolo avaliativo
+  - **Enquadramento**: _Design Science Research_
 
 ---
 
