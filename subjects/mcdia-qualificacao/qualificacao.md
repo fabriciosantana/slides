@@ -435,11 +435,12 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 # Resultado preliminar
 
-- **32 de 32 perguntas** foram processadas sem erro na execução integral do piloto
-- **9,094 / 10**: Média atribuída pelo juiz automatizado, com rubrica exploratória; as notas variaram de 4 a 10
-- **28 de 32 itens** sinalizações de alto risco de mistura de autores nos trechos recuperados
+- **Execução:** 32/32 perguntas processadas sem erro.
+- **Juiz automatizado:** média de 9,094/10; 20/32 respostas receberam nota máxima e três tiveram nota igual ou inferior a 6 (intervalo: 4–10).
+- **Recuperação:** 28/32 itens receberam sinalização de alto risco de mistura de autores nos trechos recuperados.
+- **Caso crítico (4/10):** diante de uma pergunta sobre ruído lexical da sigla “SUS”, o sistema respondeu que não encontrou informação, sem indicar como evitar esse ruído nem citar fontes.
 
-<div class="source">Configuração registrada: text-embedding-3-small e gpt-5-nano; o mesmo gpt-5-nano atuou como gerador e juiz.</div>
+<div class="source">Piloto estratificado; execução integral com text-embedding-3-small e gpt-5-nano. O mesmo gpt-5-nano atuou como gerador e juiz.</div>
 
 ---
 
