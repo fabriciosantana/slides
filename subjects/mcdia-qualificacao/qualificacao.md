@@ -473,8 +473,6 @@ Protocolo que articula recuperação, geração, verificabilidade das fontes, av
 
 # Referências essenciais
 
-<div class="tiny">
-
 - BANDEIRA, C. L.; BERNARDES, C. B. Information vs Engagement in Parliamentary Websites. *Revista de Sociologia e Política*, 2016.
 - ES, S. et al. Ragas: Automated Evaluation of Retrieval Augmented Generation. 2023.
 - HEVNER, A. R. et al. Design Science in Information Systems Research. *MIS Quarterly*, 2004.
@@ -482,5 +480,3 @@ Protocolo que articula recuperação, geração, verificabilidade das fontes, av
 - MANNING, C. D.; RAGHAVAN, P.; SCHÜTZE, H. *Introduction to Information Retrieval*. 2008.
 - SAAD-FALCON, J. et al. ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems. *NAACL*, 2024.
 - NIU, C. et al. RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models. *ACL*, 2024.
-
-</div>
