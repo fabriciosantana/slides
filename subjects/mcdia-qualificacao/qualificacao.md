@@ -20,7 +20,7 @@ footer: <span>Mestrado Profissional em Administração Pública</span><span>Téc
 
 **Objetivo da apresentação**
 
-Apresentação de pesquisa para banca de qualificação do Mestrado Profissional em Administração Pública com ênfase em Ciência de Dados e Inteligência.
+Apresentação de pesquisa para banca de qualificação do Mestrado Profissional em Administração Pública com ênfase em Ciência de Dados e Inteligência Artificial.
 
 </div>
 
