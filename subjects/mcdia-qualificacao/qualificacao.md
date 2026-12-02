@@ -373,7 +373,7 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 **Exemplos**
 
-- Quais argumentos do Paulo Paim sobre a concentração bancária no Brasil?
+- Quais argumentos de Ciro Nogueira sobre a concentração bancária no Brasil?
 - Compare como Ciro Nogueira e Wellington Fagundes usam diagnósticos econômicos para defender mudanças estruturais.
 - Separe, em duas listas, a posição de Confúcio Moura e Izalci Lucas sobre educação, ciência e financiamento.
 
@@ -389,10 +389,25 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 # Piloto e experimento de viabilidade
 
+<div class="columns">
+
+<div>
+
 - **Preparação e avaliação**: Scripts Python para preparar documentos e registrar as avaliações
 - **Interface e orquestração**: Open WebUI recebe a pergunta e coordena o fluxo RAG
 - **Armazenamento vetorial**: ChromaDB mantém os trechos indexados para recuperação
 - **Fluxo**: Pergunta → recuperação de trechos → contexto encaminhado ao modelo → resposta, fontes e metadados registrados para inspeção
+
+
+</div>
+
+<div>
+
+<img src="../images/mcdia-qualificacao/piloto-pergunta.png">
+
+</div>
+
+</div>
 
 ---
 
@@ -401,19 +416,11 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 # Protocolo de avaliação
 
-<div class="columns">
-
-<div class="callout">
-
 **Recuperação documental**
 
-- Comparação planejada: BM25, busca vetorial e híbrida.
-- Mesmas perguntas, evidências de referência e condições.
-- Recall@1/5/10, MRR e nDCG; Precision@k e Hit@k conforme os julgamentos disponíveis.
-
-</div>
-
-<div class="callout">
+- Comparação planejada: BM25, busca vetorial e híbrida
+- Mesmas perguntas, evidências de referência e condições
+- Recall@1/5/10, MRR e nDCG; Precision@k e Hit@k
 
 **Geração e verificabilidade**
 
@@ -421,93 +428,21 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 - Avaliação humana independente e juiz automatizado auxiliar.
 - Análise de concordâncias, divergências, autoria e casos críticos.
 
-</div>
-
-</div>
-
-<div class="source">O protocolo mantém as camadas avaliativas separadas e as relaciona por evidências rastreáveis.</div>
-
 ---
 
 <!-- 1:20 -->
 <!-- _class: compact -->
 
-# Resultado preliminar de viabilidade
+# Resultado preliminar
 
-<div class="columns" style="align-items: center;">
-
-<div>
-
-<div class="callout">
-
-**32 de 32 perguntas**
-
-Foram processadas sem erro na execução integral do piloto.
-
-</div>
-
-<div class="callout">
-
-**9,094 / 10**
-
-Média atribuída pelo juiz automatizado, com rubrica exploratória.
-
-</div>
-
-</div>
-
-<div class="callout">
-
-**28 de 32 itens**
-
-O registro sinalizou alto risco de mistura de autores nos trechos recuperados. É um alerta para inspeção, não confirmação de erro em todas as respostas.
-
-</div>
-
-</div>
+- **32 de 32 perguntas** foram processadas sem erro na execução integral do piloto
+- **9,094 / 10**: Média atribuída pelo juiz automatizado, com rubrica exploratória; as notas variaram de 4 a 10
+- **28 de 32 itens** sinalizações de alto risco de mistura de autores nos trechos recuperados
 
 <div class="source">Configuração registrada: text-embedding-3-small e gpt-5-nano; o mesmo gpt-5-nano atuou como gerador e juiz.</div>
 
 ---
 
-<!-- 1:10 -->
-<!-- _class: compact -->
-
-# Alcance e limites dos resultados
-
-<div class="columns" style="--columns: 3;">
-
-<div class="callout">
-
-**A nota não mede recuperação**
-
-Foi produzida por uma rubrica exploratória e não constitui avaliação humana independente.
-
-</div>
-
-<div class="callout">
-
-**Reprodução limitada**
-
-Dois enunciados diferem da bateria atualmente preservada; temperatura, top-p e limite de tokens não estão registrados.
-
-</div>
-
-<div class="callout">
-
-**Experimento principal pendente**
-
-Não há conjunto de referência validado, comparação controlada entre recuperadores nem avaliação humana independente. H1–H3 continuam em aberto.
-
-</div>
-
-</div>
-
-<blockquote>A execução demonstra viabilidade do fluxo, mas não permite concluir sobre desempenho ou qualidade geral das respostas.</blockquote>
-
----
-
-<!-- 1:00 -->
 <!-- _class: compact -->
 
 # Próximas etapas
@@ -518,42 +453,18 @@ Não há conjunto de referência validado, comparação controlada entre recuper
 4. Aplicar a rubrica principal e obter julgamentos humanos independentes.
 5. Analisar métricas, categorias, divergências e casos críticos; então avaliar H1–H3.
 
-<div class="callout">
-
-**Critério transversal**
-
-Preservar a rastreabilidade entre pergunta, evidência recuperada, resposta e julgamento.
-
-</div>
+> Na execução dos experimentos será preservado a rastreabilidade entre pergunta, evidência recuperada, resposta e julgamento.
 
 ---
 
 <!-- 0:50 -->
 <!-- _class: compact -->
 
-# Contribuição esperada e discussão
-
-<div class="columns">
-
-<div class="callout">
+# Contribuição esperada
 
 **Contribuição esperada**
 
 Protocolo que articula recuperação, geração, verificabilidade das fontes, avaliação humana, julgamento automatizado e análise qualitativa em um caso legislativo brasileiro.
-
-</div>
-
-<div class="callout">
-
-**Questões para a banca**
-
-- A operacionalização das hipóteses responde à pergunta de pesquisa?
-- O conjunto de referência proposto sustenta a comparação dos recuperadores?
-- A rubrica contempla as dimensões relevantes para este caso?
-
-</div>
-
-</div>
 
 ---
 
