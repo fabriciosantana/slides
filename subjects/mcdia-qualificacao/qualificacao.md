@@ -448,7 +448,7 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 # Próximas etapas
 
-1. Revisar a bateria, confirmar respondibilidade e validar documentos e trechos de referência.
+1. Revisar a bateria de perguntas, confirmar respondibilidade e validar documentos e trechos de referência.
 2. Fixar segmentação e configurações do sistema; registrar modelos e parâmetros.
 3. Comparar BM25, recuperação vetorial e híbrida sob condições equivalentes.
 4. Aplicar a rubrica principal e obter julgamentos humanos independentes.
@@ -458,14 +458,9 @@ Organizar técnicas de avaliação de sistemas RAG em um protocolo articulado e 
 
 ---
 
-<!-- 0:50 -->
-<!-- _class: compact -->
-
 # Contribuição esperada
 
-**Contribuição esperada**
-
-Protocolo que articula recuperação, geração, verificabilidade das fontes, avaliação humana, julgamento automatizado e análise qualitativa em um caso legislativo brasileiro.
+> Protocolo que articula recuperação, geração, verificabilidade das fontes, avaliação humana, julgamento automatizado e análise qualitativa em um caso legislativo brasileiro.
 
 ---
 
