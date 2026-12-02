@@ -124,3 +124,18 @@ O script de HTML tambem copia os assets necessarios para `dist/assets/` e
 
 Tambem e possivel usar a extensao Marp for VS Code apontando para
 `themes/idp.css` como tema local.
+
+## Apresentação para qualificação
+
+A apresentação atual da dissertação está em `subjects/mcdia-qualificacao/qualificacao.md` e segue o tema IDP de `themes/idp.css`.
+
+O HTML é gerado como `dist/mcdia-qualificacao/index.html`, permitindo acessar a apresentação pela URL do diretório.
+
+Para gerar o HTML e o PDF, respectivamente:
+
+```bash
+npm run html:mcdia-qualificacao
+npm run pdf:mcdia-qualificacao
+```
+
+A geração de PDF requer Chrome, Edge ou Firefox. O PDF é gravado em `dist/mcdia-qualificacao/qualificacao.pdf`.
