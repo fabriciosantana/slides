@@ -139,3 +139,14 @@ npm run pdf:mcdia-qualificacao
 ```
 
 A geração de PDF requer Chrome, Edge ou Firefox. O PDF é gravado em `dist/mcdia-qualificacao/qualificacao.pdf`.
+
+## Apresentação Legal-QAFD-RAG
+
+A apresentação de quatro slides para a exposição oral de cinco minutos está em `subjects/legal-qafd-rag/legal-qafd-rag.md`. Para gerar os arquivos:
+
+```bash
+npm run html:legal-qafd-rag
+npm run pdf:legal-qafd-rag
+```
+
+Os resultados são gravados em `dist/legal-qafd-rag/`.
