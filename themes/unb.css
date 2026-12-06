@@ -214,6 +214,24 @@ section footer {
   font-size: 16px;
 }
 
+.source {
+  position: absolute;
+  right: 88px;
+  bottom: 45px;
+  left: 88px;
+  color: var(--unb-muted);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.figure {
+  display: block;
+  max-width: 100%;
+  max-height: 310px;
+  margin: 0 auto 12px;
+  object-fit: contain;
+}
+
 .center {
   text-align: center;
 }

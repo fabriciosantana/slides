@@ -143,7 +143,7 @@ A geração de PDF requer Chrome, Edge ou Firefox. O PDF é gravado em `dist/mcd
 
 ## Apresentação Legal-QAFD-RAG
 
-A apresentação de quatro slides para a exposição oral de cinco minutos está em `subjects/legal-qafd-rag/legal-qafd-rag.md`. Para gerar os arquivos:
+A apresentação de quatro slides para a exposição oral de cinco minutos está em `subjects/legal-qafd-rag/legal-qafd-rag.md` e usa o tema UnB (`themes/unb.css`). Para gerar os arquivos:
 
 ```bash
 npm run html:legal-qafd-rag

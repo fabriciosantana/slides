@@ -1,6 +1,6 @@
 ---
 marp: true
-theme: idp
+theme: unb
 paginate: true
 html: true
 footer: <span>Redes Neurais e Aprendizado Profundo</span><span>Legal-QAFD-RAG</span><span>UnB · 2026/2</span><span>Fabricio Fernandes Santana</span>
@@ -10,19 +10,17 @@ footer: <span>Redes Neurais e Aprendizado Profundo</span><span>Legal-QAFD-RAG</s
 <!-- _class: title -->
 <!-- _paginate: false -->
 
+<span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
+
 ## Projeto Individual 2 · RNAP · Universidade de Brasília
 
 # Legal-QAFD-RAG
 
-<div class="objectives">
-
-**Recuperação jurídica com contexto temporal e normativo**
-
-Uma extensão do QAFD-RAG para recuperar evidências de contratações públicas considerando a data da consulta e relações entre leis e regulamentos.
-
+<div class="subtitle">
+Recuperação jurídica com contexto temporal e normativo: uma extensão para considerar a data da consulta e relações entre leis e regulamentos.
 </div>
 
-<div class="contact">
+<div class="title-meta">
 Fabricio Fernandes Santana<br>
 Programa de Pós-Graduação em Informática<br>
 Dezembro de 2026
@@ -32,6 +30,8 @@ Dezembro de 2026
 
 <!-- 1:20 | motivação, lacuna e proposta -->
 <!-- _class: compact -->
+
+<span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
 
 # Problema e proposta
 
@@ -69,6 +69,8 @@ Acrescenta ao roteamento fatores de elegibilidade temporal e vínculos anotados 
 
 <!-- 1:30 | dados e comparação -->
 <!-- _class: compact -->
+
+<span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
 
 # Experimento
 
@@ -118,6 +120,8 @@ Recuperação e montagem do contexto; sem geração final de respostas.
 
 <!-- 1:50 | resultados e conclusão -->
 <!-- _class: compact -->
+
+<span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
 
 # Resultados e interpretação
 
