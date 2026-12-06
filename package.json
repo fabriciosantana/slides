@@ -42,7 +42,8 @@
     "html:mcdia-qualificacao": "npm run assets && marp subjects/mcdia-qualificacao/qualificacao.md --html --output dist/mcdia-qualificacao/index.html",
     "pdf:mcdia-qualificacao": "npm run assets && marp subjects/mcdia-qualificacao/qualificacao.md --pdf --allow-local-files --base-url file://$PWD/dist/mcdia-qualificacao/ --output dist/mcdia-qualificacao/qualificacao.pdf",
     "html:legal-qafd-rag": "mkdir -p dist/legal-qafd-rag dist/images/legal-qafd-rag dist/assets && cp assets/IDP.png dist/assets/IDP.png && cp subjects/legal-qafd-rag/images/* dist/images/legal-qafd-rag/ && marp subjects/legal-qafd-rag/legal-qafd-rag.md --html --output dist/legal-qafd-rag/index.html",
-    "pdf:legal-qafd-rag": "mkdir -p dist/legal-qafd-rag dist/images/legal-qafd-rag dist/assets && cp assets/IDP.png dist/assets/IDP.png && cp subjects/legal-qafd-rag/images/* dist/images/legal-qafd-rag/ && marp subjects/legal-qafd-rag/legal-qafd-rag.md --pdf --allow-local-files --base-url file://$PWD/dist/legal-qafd-rag/ --output dist/legal-qafd-rag/legal-qafd-rag.pdf"
+    "pdf:legal-qafd-rag": "mkdir -p dist/legal-qafd-rag dist/images/legal-qafd-rag dist/assets && cp assets/IDP.png dist/assets/IDP.png && cp subjects/legal-qafd-rag/images/* dist/images/legal-qafd-rag/ && marp subjects/legal-qafd-rag/legal-qafd-rag.md --pdf --allow-local-files --base-url file://$PWD/dist/legal-qafd-rag/ --output dist/legal-qafd-rag/legal-qafd-rag.pdf",
+    "html:unb-template": "mkdir -p dist/unb-template dist/assets/unb && cp assets/unb/assinatura-basica-horizontal.png dist/assets/unb/assinatura-basica-horizontal.png && marp subjects/unb-template/preview.md --html --output dist/unb-template/index.html"
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4.5.1"

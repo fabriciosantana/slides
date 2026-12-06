@@ -3,6 +3,7 @@
 ## Estrutura
 
 - `themes/idp.css`: tema Marp com paleta, capa, barra superior, rodapé e logo.
+- `themes/unb.css`: tema Marp com cores e assinatura visual institucional da UnB.
 - `assets/IDP.png`: logo usado pelo tema.
 - `subjects/`: disciplinas, aulas e materiais de apoio.
 - `subjects/poo/poo.md`: arquivo principal da disciplina POO.
@@ -150,3 +151,15 @@ npm run pdf:legal-qafd-rag
 ```
 
 Os resultados são gravados em `dist/legal-qafd-rag/`.
+
+## Tema UnB
+
+O tema reutilizável está em `themes/unb.css` e usa a assinatura oficial horizontal armazenada em `assets/unb/`. Ele aplica o Azul UnB e o Verde UnB, com fundo branco para preservar a leitura e a assinatura institucional. Usa UnB Office ou UnB Pro quando instaladas e recorre a Arial como alternativa.
+
+Para utilizá-lo, defina `theme: unb` no front matter. `subjects/unb-template/` contém um exemplo de capa, conteúdo e síntese. Gere a prévia HTML com:
+
+```bash
+npm run html:unb-template
+```
+
+A marca e as referências de cor foram obtidas no [portal de identidade visual da UnB](https://marca.unb.br/). A origem do arquivo da assinatura está documentada em `assets/unb/README.md`.

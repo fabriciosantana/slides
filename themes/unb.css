@@ -1,0 +1,323 @@
+/* @theme unb */
+
+@import 'default';
+
+:root {
+  --unb-blue: #003a7a;
+  --unb-green: #00822e;
+  --unb-blue-dark: #002b5c;
+  --unb-blue-soft: #eaf0f7;
+  --unb-green-soft: #eaf4ed;
+  --unb-ink: #202833;
+  --unb-muted: #586474;
+  --unb-rule: #d6dde5;
+  --unb-paper: #ffffff;
+  --unb-font: "UnB Office", "UnB Pro", "Arial", sans-serif;
+}
+
+section {
+  box-sizing: border-box;
+  width: 1280px;
+  height: 720px;
+  padding: 94px 88px 66px;
+  color: var(--unb-ink);
+  background: var(--unb-paper);
+  font-family: var(--unb-font);
+  font-size: 27px;
+  line-height: 1.35;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 0 0 auto;
+  height: 12px;
+  background: linear-gradient(to right, var(--unb-blue) 0 76%, var(--unb-green) 76% 100%);
+}
+
+section::after {
+  position: absolute;
+  right: 44px;
+  bottom: 24px;
+  color: var(--unb-muted);
+  font-size: 14px;
+  content: attr(data-marpit-pagination);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--unb-blue);
+  font-family: var(--unb-font);
+  line-height: 1.13;
+}
+
+h1 {
+  margin: 0 0 25px;
+  font-size: 43px;
+  font-weight: 700;
+}
+
+h2 {
+  margin: 0 0 20px;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+h3 {
+  margin: 20px 0 10px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+p {
+  margin: 0 0 17px;
+}
+
+ul,
+ol {
+  margin: 0 0 18px;
+  padding-left: 1.15em;
+}
+
+li {
+  margin: 0 0 9px;
+}
+
+li::marker {
+  color: var(--unb-green);
+}
+
+strong {
+  color: var(--unb-blue-dark);
+}
+
+a {
+  color: var(--unb-blue);
+}
+
+blockquote {
+  margin: 24px 0;
+  padding: 16px 22px;
+  border-left: 6px solid var(--unb-green);
+  background: var(--unb-green-soft);
+  color: var(--unb-ink);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 22px;
+}
+
+th {
+  color: #fff;
+  background: var(--unb-blue);
+  text-align: left;
+}
+
+th,
+td {
+  padding: 10px 13px;
+  border-bottom: 1px solid var(--unb-rule);
+}
+
+tr:nth-child(even) td {
+  background: #f5f7f9;
+}
+
+code {
+  color: var(--unb-blue-dark);
+  background: var(--unb-blue-soft);
+  font-size: 0.88em;
+}
+
+pre {
+  border: 1px solid var(--unb-rule);
+  border-top: 4px solid var(--unb-green);
+  border-radius: 4px;
+  background: #f6f8fa;
+}
+
+section footer {
+  position: absolute;
+  right: 88px;
+  bottom: 19px;
+  left: 88px;
+  color: var(--unb-muted);
+  font-size: 14px;
+  line-height: 1;
+}
+
+.unb-mark {
+  display: block;
+  position: absolute;
+  top: 31px;
+  right: 88px;
+  width: 138px;
+  aspect-ratio: 1383 / 354;
+  background: url("../assets/unb/assinatura-basica-horizontal.png") center / contain no-repeat;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--unb-green);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.lead {
+  max-width: 950px;
+  color: var(--unb-muted);
+  font-size: 31px;
+  line-height: 1.32;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(var(--columns, 2), minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.card {
+  padding: 22px 24px;
+  border: 1px solid var(--unb-rule);
+  border-top: 5px solid var(--unb-blue);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.card.green {
+  border-top-color: var(--unb-green);
+}
+
+.card h3:first-child {
+  margin-top: 0;
+}
+
+.callout {
+  padding: 16px 20px;
+  border-left: 6px solid var(--unb-green);
+  background: var(--unb-green-soft);
+}
+
+.small {
+  font-size: 21px;
+}
+
+.tiny {
+  color: var(--unb-muted);
+  font-size: 16px;
+}
+
+.center {
+  text-align: center;
+}
+
+section.title {
+  padding: 0;
+  background:
+    linear-gradient(90deg, #fff 0%, #fff 68%, var(--unb-blue) 68%, var(--unb-blue) 100%);
+}
+
+section.title::before {
+  height: 15px;
+}
+
+section.title::after,
+section.title footer {
+  display: none;
+}
+
+section.title h1 {
+  position: absolute;
+  top: 238px;
+  left: 78px;
+  width: 690px;
+  margin: 0;
+  color: var(--unb-blue);
+  font-size: 52px;
+  line-height: 1.08;
+}
+
+section.title h2 {
+  position: absolute;
+  top: 190px;
+  left: 80px;
+  width: 660px;
+  margin: 0;
+  color: var(--unb-green);
+  font-size: 21px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+section.title .subtitle {
+  position: absolute;
+  top: 380px;
+  left: 82px;
+  width: 610px;
+  color: var(--unb-muted);
+  font-size: 25px;
+}
+
+section.title .unb-mark {
+  top: 58px;
+  right: auto;
+  left: 80px;
+  width: 180px;
+}
+
+section.title .title-meta {
+  position: absolute;
+  right: 54px;
+  bottom: 52px;
+  left: 76%;
+  color: #fff;
+  font-size: 17px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+section.dark {
+  color: #fff;
+  background: var(--unb-blue-dark);
+}
+
+section.dark::before {
+  background: var(--unb-green);
+}
+
+section.dark h1,
+section.dark h2,
+section.dark h3,
+section.dark strong {
+  color: #fff;
+}
+
+section.dark section footer,
+section.dark footer,
+section.dark::after {
+  color: #dce5ef;
+}
+
+section.dark .callout {
+  color: var(--unb-ink);
+}
+
+section.dark .callout strong {
+  color: var(--unb-blue-dark);
+}
+
+section.compact {
+  padding-top: 82px;
+  font-size: 24px;
+}
+
+section.no-mark .unb-mark {
+  display: none;
+}
