@@ -3,10 +3,32 @@ marp: true
 theme: unb
 paginate: true
 html: true
+---
+
+<!-- capa -->
+<!-- _class: title -->
+<!-- _paginate: false -->
+
+<span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
+
+## Programa de Pós-Graduação em Informática - PPGI
+
+<div class="subtitle">
+
+**Legal-QAFD-RAG: Recuperação jurídica com contexto temporal e normativo**
+
+</div>
+
+<div class="title-meta">
+Disciplina: Redes Neurais e Aprendizado Profundo<br>
+Aluno: Fabricio Fernandes Santana<br>
+Professor: Dibio Leandro Borges<br>
+2026/2
+</div>
 
 ---
 
-<!-- 0:20 | abertura -->
+<!-- 0:20 | contexto -->
 <!-- _class: compact -->
 <!-- _paginate: false -->
 
@@ -167,7 +189,7 @@ busca melhorar a recuperação, especialmente em perguntas multi-hop, ao utiliza
 
 # Resultados e conslusão
 
-<img class="figure" src="../images/legal-qafd-rag/metricas-teste.png" alt="Recall@5, acurácia de versão@5 e contaminação temporal para V, Q, QF e LTH" style="max-height: 310px; margin: 0 auto 12px;">
+<img class="figure" src="images/metricas-teste.png" alt="Recall@5, acurácia de versão@5 e contaminação temporal para V, Q, QF e LTH" style="max-height: 310px; margin: 0 auto 12px;">
 
 **Conclusão:** No corpus avaliado, o Legal-QAFD-RAG melhorou Recall@5 e acurácia de versão@5 em relação a Q, mas não superou QF; os ganhos concentraram-se em uma consulta, e a não convergência da difusão e a ausência de avaliação de respostas geradas limitam as conclusões à recuperação.
 
