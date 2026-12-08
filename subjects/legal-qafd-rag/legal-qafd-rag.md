@@ -3,28 +3,57 @@ marp: true
 theme: unb
 paginate: true
 html: true
-footer: <span>Redes Neurais e Aprendizado Profundo</span><span>Legal-QAFD-RAG</span><span>UnB · 2026/2</span><span>Fabricio Fernandes Santana</span>
+
 ---
 
 <!-- 0:20 | abertura -->
-<!-- _class: title -->
+<!-- _class: compact -->
 <!-- _paginate: false -->
 
 <span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
 
-## Projeto Individual 2 · RNAP · Universidade de Brasília
+# Contexto
 
-# Legal-QAFD-RAG
+<div class="columns small" style="--columns: 3;">
 
-<div class="subtitle">
-Recuperação jurídica com contexto temporal e normativo: uma extensão para considerar a data da consulta e relações entre leis e regulamentos.
+<div class="callout">
+
+**Grandes modelos de linguagem** (LLMs)
+
+- podem gerar informações incorretas e refletir conhecimento desatualizado
+
 </div>
 
-<div class="title-meta">
-Fabricio Fernandes Santana<br>
-Programa de Pós-Graduação em Informática<br>
-Dezembro de 2026
+<div class="callout">
+
+**Geração aumentada por recuperação** (RAG)
+
+- recupera trechos de um corpus externo e fornece como contexto ao modelo
+
 </div>
+
+<div class="callout">
+
+**Abordagens RAG baseadas em grafos** (GraphRAG):
+
+- organiza um grafo que permite explorar conexões entre evidências
+
+</div>
+
+</div>
+
+<br>
+
+**Paper apresentado no ICLR 2026**
+
+<div class="callout">
+
+- **_Query-Aware Flow Diffusion For Graph-Based RAG With Retrieval Guarantees_**: QAFD-RAG
+
+busca melhorar a recuperação, especialmente em perguntas multi-hop, ao utilizar a consulta para adaptar os pesos das arestas e orientar a difusão de fluxo em direção a subgrafos mais relevantes
+</div>
+
+<div class="source">GAO et al., 2024; LEWIS et al., 2020; TANG; YANG, 2024; XIANG et al., 2026 (<b>ICLR 2026</b>); ZHOU et al., 2026 (<b>ICLR 2026</b>).</div>
 
 ---
 
@@ -35,31 +64,27 @@ Dezembro de 2026
 
 # Problema e proposta
 
-<div class="columns small" style="--columns: 2;">
+<div class="callout">
+
+**Domínio jurídico**
+
+- pertinência temática das evidências não assegura sua aplicabilidade à data consultada
+- vigência de normas e relações hieráquicas entre normas devem ser considerados
+- QAFD-RAG não considera essas dimensões na ponderação e difusão de fluxo do grafo
+
+</div>
+
+<br>
 
 <div class="callout">
 
-**QAFD-RAG**
+**Proposta: Legal-QAFD-RAG**
 
-Pondera arestas pela afinidade entre nós e consulta; a difusão percorre o grafo para recuperar evidências que possam sustentar uma resposta.
+- integrar informações temporais e relações normativas aos pesos das que orientam a difusão
+- <b>hipótese:</b> melhorar _recall_ e acurárica dos trechos recuperados frente ao QAFD-RAG sem ponderação jurídica
 
-</div>
-
-<div class="callout">
-
-**Desafio jurídico**
-
-Pertinência temática não basta: a evidência precisa ser aplicável na data consultada e pode depender de dispositivos complementares em normas relacionadas.
 
 </div>
-
-</div>
-
-<div class="callout small">
-
-**Proposta — Legal-QAFD-RAG**
-
-Acrescenta ao roteamento fatores de elegibilidade temporal e vínculos anotados entre leis e regulamentos. A hipótese é melhorar o Recall@5 e a acurácia de versão@5 frente ao QAFD-RAG sem ponderação jurídica.
 
 </div>
 
@@ -76,45 +101,62 @@ Acrescenta ao roteamento fatores de elegibilidade temporal e vínculos anotados 
 
 <div class="columns small" style="--columns: 3;">
 
-<div class="callout tiny">
+<div class="callout">
 
 **Corpus e grafo**
 
-29 unidades dispositivo-versão<br>
-30 fragmentos<br>
-251 nós · 845 arestas
+- 29 unidades dispositivo-versão
+- 30 fragmentos
+- 251 nós e 845 arestas
 
 </div>
 
-<div class="callout tiny">
+<div class="callout">
 
 **Perguntas**
 
-24 no total<br>
-8 desenvolvimento · 16 teste<br>
-14/16 de teste multi-hop<br>
-5 famílias de teste
+- 24 no total
+- 8 de desenvolvimento e 16 de teste
+- 14/16 de teste multi-hop
 
 </div>
 
-<div class="callout tiny">
+<div class="callout">
 
 **Escopo da avaliação**
 
-Recuperação e montagem do contexto; sem geração final de respostas.
+- recuperação e montagem do contexto
+- sem geração final de respostas.
 
 </div>
 
 </div>
 
-| Método | Configuração avaliada |
-|:--|:--|
-| **V** | Busca vetorial |
-| **Q** | QAFD-RAG sem ponderação jurídica |
-| **QF** | Filtragem temporal antes da difusão |
-| **LTH** | Ponderação temporal e hierárquica proposta |
+<br>
 
-<div class="source">Métricas principais: Recall@5 e acurácia de versão@5; macro-médias com peso igual entre famílias.</div>
+<div class="columns small" style="--columns: 2;">
+
+<div>
+
+**Método**
+- V: Busca vetorial
+- Q: QAFD-RAG sem ponderação jurídica
+- QF: Filtragem temporal antes da difusão
+- LTH: Ponderação temporal e hierárquica proposta
+
+</div>
+
+<div>
+
+**Métricas**
+- **_recall_**: mede quanto do suporte esperado aparece entre os cinco primeiros resultados
+- **acurácia de versão**: mede o quanto a recuperação acerta a versão do dispositivo normativo
+- **contaminação temporal**: mede a proporção dos dispositivos-versão recuperados que são incompatíveis
+
+
+</div>
+
+</div>
 
 ---
 
@@ -123,38 +165,25 @@ Recuperação e montagem do contexto; sem geração final de respostas.
 
 <span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
 
-# Resultados e interpretação
+# Resultados e conslusão
 
 <img class="figure" src="../images/legal-qafd-rag/metricas-teste.png" alt="Recall@5, acurácia de versão@5 e contaminação temporal para V, Q, QF e LTH" style="max-height: 310px; margin: 0 auto 12px;">
 
-<div class="columns tiny" style="--columns: 3;">
+**Conclusão:** No corpus avaliado, o Legal-QAFD-RAG melhorou Recall@5 e acurácia de versão@5 em relação a Q, mas não superou QF; os ganhos concentraram-se em uma consulta, e a não convergência da difusão e a ausência de avaliação de respostas geradas limitam as conclusões à recuperação.
 
-<div class="callout">
+---
 
-**LTH vs. Q**
+<!-- _class: compact -->
 
-+2,50 p.p. em Recall@5<br>+5,00 p.p. em versão@5<br>Contaminação: 15% → 1%
+<span class="unb-mark" role="img" aria-label="Marca da Universidade de Brasília"></span>
 
-</div>
+# Principais referências
 
-<div class="callout">
+<div class="small">
 
-**LTH vs. QF**
-
-QF foi melhor nos dois desfechos principais e teve contaminação nula.
-
-</div>
-
-<div class="callout">
-
-**Limites**
-
-Ganhos principais em uma consulta; difusão não convergiu em 5.000 iterações; hierarquia não foi isolada.
+- ZHOU, Z. et al. Query-aware flow diffusion for graph-based RAG with retrieval guarantees. In: VONDRICK, C. et al. (Ed.). International Conference on Learning Representations. [s.n.], 2026. v. 2026, p. 53808–53845. Disponível em: <https://proceedings.iclr.cc/paper_files/paper/2026/file/584f32ccf76d73b85fa2053e795df697-Paper-Conference.pdf>.
+- XIANG, Z. et al. When to use graphs in RAG: A comprehensive analysis for graph retrieval-augmented generation. In: VONDRICK, C. et al. (Ed.). International Conference on Learning Representations. [s.n.], 2026. v. 2026, p. 66145–66178. Disponível em: <https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf>.
+- YAO, Y. et al. When the correct law still fails: A diagnostic benchmark for law-in-force retrieval in versioned legal RAG. In: ZHANG, Y. et al. (Ed.). Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers). Hengqin, China: Association for Computational Linguistics, 2026. p. 879–893. Disponível em: <https://aclanthology.org/2026.aacl-long.42/>. Acesso em: 5 dez. 2026.
+- TANG, Y.; YANG, Y. MultiHop-RAG: Benchmarking retrieval-augmented generation for multi-hop queries. In: Conference on Language Modeling. [s.n.], 2024. Disponível em: <https://proceedings.colm.cc/paper_files/paper/2024/hash/906419cd502575b617cc489a1a696a67-Abstract-Conference.html>. Acesso em: 6 dez. 2026.
 
 </div>
-
-</div>
-
-**Conclusão:** há sinal de benefício sobre Q neste corpus, mas não evidência de superioridade sobre a filtragem temporal nem de benefício hierárquico isolado.
-
-<div class="source">Resultados descritivos em 16 perguntas de teste; não houve geração de respostas nem inferência de superioridade geral.</div>
